@@ -1,0 +1,18 @@
+# Binaries
+raytracer
+*.exe
+*.exe~
+
+# Output files (keep sample renders)
+*.ppm
+
+# Editor/IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
